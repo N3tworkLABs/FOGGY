@@ -1,0 +1,40 @@
+# Project FOGGY — .gitignore
+# NEVER commit real FortiGate data or audit maps
+
+# === SENSITIVE DATA (NEVER commit) ============
+data/
+reports/
+*.conf
+*.bak
+
+# === PYTHON ===================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# === VIRTUAL ENVIRONMENTS =====================
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# === LOGS & TEMP ==============================
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# === IDE / OS =================================
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
