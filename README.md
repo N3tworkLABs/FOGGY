@@ -18,6 +18,11 @@ Anonymize FortiGate configuration backups with [Microsoft Presidio](https://gith
 
 ## 🚀 Quick Install
 
+### Windows (Easy)
+1. Double-click `setup_windows.bat`.
+2. To start the interface, double-click `start_viewer.bat`.
+
+### Linux / Mac / CLI
 ```bash
 # Clone and enter
 cd Foggy

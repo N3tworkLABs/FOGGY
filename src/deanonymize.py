@@ -37,9 +37,10 @@ log = logging.getLogger(__name__)
 # ──────────────────────────────────────────────
 # CARPETAS DEL PROYECTO
 # ──────────────────────────────────────────────
-DIR_AI_RESPONSES  = Path("3-output")             # Respuestas de la IA (con alias)
-DIR_REPORTS       = Path("reports")              # Reportes Presidio (alias <-> real)
-DIR_DEANONYMIZED  = Path("4-output-deanonymized") # Salida restaurada
+BASE_DIR          = Path(__file__).resolve().parent.parent
+DIR_AI_RESPONSES  = BASE_DIR / "data" / "ai-responses"
+DIR_REPORTS       = BASE_DIR / "reports"
+DIR_DEANONYMIZED  = BASE_DIR / "data" / "restored"
 
 # Patrón de alias: <TIPO_NNN>  (ej: <IP_001>, <SECRET_003>)
 ALIAS_PATTERN = re.compile(r"<([A-Z_]+_\d{3})>")

@@ -1007,7 +1007,7 @@ class Handler(BaseHTTPRequestHandler):
         """Lanza anonymize_backup.py como subproceso."""
         try:
             result = subprocess.run(
-                [sys.executable, "anonymize_backup.py"],
+                [sys.executable, "anonymize.py"],
                 capture_output=True,
                 text=True,
                 timeout=300,
